@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seite nicht gefunden | Best Taxi Service</title>
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" href="/images/Logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#C9A227;--bg:#050505;--line:rgba(255,255,255,.10)}
+body{background:var(--bg);color:#fff;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:48px 20px 72px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:48px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600}
+.brand img{height:34px;width:auto}
+.tel{color:var(--gold);text-decoration:none;font-weight:600;white-space:nowrap}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,6vw,46px);font-weight:700;line-height:1.15;margin-bottom:14px}
+.code{color:var(--gold);letter-spacing:.18em;font-size:.78rem;text-transform:uppercase;margin-bottom:12px}
+p{color:rgba(255,255,255,.72);margin-bottom:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 44px}
+.btn{display:inline-block;padding:13px 22px;border-radius:2px;text-decoration:none;font-weight:600;font-size:.94rem}
+.btn-gold{background:var(--gold);color:#050505}
+.btn-ghost{border:1px solid var(--line);color:#fff}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;margin:0 0 14px}
+ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px}
+li a{color:rgba(255,255,255,.78);text-decoration:none;font-size:.94rem;border-bottom:1px solid transparent}
+li a:hover{color:var(--gold);border-color:var(--gold)}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:rgba(255,255,255,.45);font-size:.84rem}
+footer a{color:rgba(255,255,255,.6)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><img src="/images/Logo.png" alt="Best Taxi Service Winterthur"><span>Best Taxi Service</span></a>
+    <a class="tel" href="tel:+41797480786">+41 79 748 07 86</a>
+  </header>
+
+  <p class="code">Fehler 404</p>
+  <h1>Diese Seite gibt es nicht mehr</h1>
+  <p>Die Adresse ist falsch geschrieben oder die Seite wurde verschoben. Ihre Fahrt können Sie trotzdem in einer Minute buchen &ndash; rufen Sie an oder schreiben Sie uns per WhatsApp, Sie erhalten den Festpreis sofort.</p>
+
+  <div class="btns">
+    <a class="btn btn-gold" href="tel:+41797480786">Jetzt anrufen &middot; +41 79 748 07 86</a>
+    <a class="btn btn-ghost" href="https://wa.me/41797480786" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn-ghost" href="/">Zur Startseite</a>
+  </div>
+
+  <h2>Beliebte Seiten</h2>
+  <ul>
+    <li><a href="/flughafentransfer-zuerich/">Flughafentransfer Zürich</a></li>
+    <li><a href="/taxi-flughafen-zuerich/">Taxi Flughafen Zürich</a></li>
+    <li><a href="/preise-flughafentransfer/">Alle Festpreise</a></li>
+    <li><a href="/taxi-winterthur/">Taxi Winterthur</a></li>
+    <li><a href="/taxi-zuerich/">Taxi Zürich Stadt</a></li>
+    <li><a href="/grossraum-taxi-zuerich/">Grossraum-Taxi für 6 Personen</a></li>
+    <li><a href="/limousinenservice-zuerich/">Limousinenservice Zürich</a></li>
+    <li><a href="/flughafen-zuerich-langstrecken/">Langstrecken: Davos, St. Moritz</a></li>
+    <li><a href="/en/zurich-airport-transfer/" hreflang="en">English: Zurich Airport transfer</a></li>
+  </ul>
+
+  <footer>
+    <p><strong>Best Taxi Service. Herr Tüzün</strong> &middot; Dättnauerstrasse 54c, 8406 Winterthur<br>
+    Telefon: <a href="tel:+41797480786">+41 79 748 07 86</a> &middot; E-Mail: <a href="mailto:info@besttaxiservice.ch">info@besttaxiservice.ch</a> &middot; 24 Stunden geöffnet</p>
+  </footer>
+</div>
+</body>
+</html>
